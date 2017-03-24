@@ -41,7 +41,7 @@ apiVersion: v1
 clusters:
 - cluster:
     certificate-authority-data: REDACTED
-    server: https://104.154.230.55
+    server: https://101.102.103.104
   name: gke_myproject-123456_us-central1-a_cluster-1
 contexts:
 - context:
